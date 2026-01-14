@@ -39,13 +39,19 @@ Para minimizar la carga en la capa de aplicación y garantizar la seguridad de l
 
 ### 3. Optimización para Consultas Transaccionales
 Se han definido índices (`INDEX`) en columnas clave para acelerar la respuesta en entornos de alta concurrencia, específicamente en la gestión de mantenimientos y colaboraciones activas.
+---
 
+## 🧪 Demostración de Lógica (Seeds & Queries)
+Para validar la arquitectura, el repositorio incluye el archivo `ConsultasEjemplo.sql`, el cual contiene:
+* **Poblado de Datos (Seeding):** Inserción de un entorno de prueba con empresas ficticias, cuotas, sectores y geolocalizaciones.
+* **Queries de Negocio:** Consultas avanzadas que demuestran el funcionamiento del motor de matchmaking, el reporte de facturación pendiente y el estado de las colaboraciones activas.
+* **Test de Restricciones:** Validación práctica de las restricciones `CHECK` definidas en el esquema.
 ---
 
 ## 📂 Contenido del Repositorio
-* `EstructuraBDD.sql`: Script de despliegue que incluye la creación de esquemas, tablas, restricciones de integridad e índices.
-* `ModeloER.png`: Documentación visual de la arquitectura técnica (diseñada en Draw.io).
-
+* `EstructuraBDD.sql`: Script completo de creación de esquemas, tablas, restricciones e índices.
+* `ConsultasEjemplo.sql`: Script de pruebas con datos ficticios y consultas de lógica de negocio.
+* `ModeloER.png` / `ModeloTablas.png`: Documentación visual de la arquitectura técnica diseñada en Draw.io.
 ---
 
 ## 📬 Contacto
